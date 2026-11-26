@@ -5,19 +5,13 @@
 
 - 🔭 I’m currently working on [Order Matching Engine](https://github.com/faithscript)
 
-- 🌱 I’m currently learning **Distributed systems, C++ concurrency, operating systems, and computer networking**
-
-- 👯 I’m looking to collaborate on **Interesting software engineering and open-source projects**
-
-- 👨‍💻 All of my projects are available at [https://github.com/faithscript](https://github.com/faithscript)
-
 - 💬 Ask me about **C++, Python, algorithms, backend development, data engineering, and performance optimization**
 
 - 📫 How to reach me **fanyanwu6799@gmail.com**
 
 - 📄 Know about my experiences [https://linkedin.com/in/fanyanwu/](https://linkedin.com/in/fanyanwu/)
 
-- ⚡ Fun fact **I hate driving, not because of the act itself, but because it consumes time and mental bandwidth that could be better spent elsewhere.**
+- ⚡ Fun fact: **I hate driving, not because of the act itself, but because it consumes time and mental bandwidth that could be better spent elsewhere.**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
