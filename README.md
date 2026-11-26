@@ -17,7 +17,7 @@
 
 - 📄 Know about my experiences [https://linkedin.com/in/fanyanwu/](https://linkedin.com/in/fanyanwu/)
 
-- ⚡ Fun fact **I’m a LeetCode Knight.**
+- ⚡ Fun fact **I hate driving, not because of the act itself, but because it consumes time and mental bandwidth that could be better spent elsewhere.**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
