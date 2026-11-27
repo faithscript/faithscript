@@ -3,7 +3,7 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=faithscript" alt="faithscript" /></a> </p>
 
-- 🔭 I’m currently working on [Order Matching Engine](https://github.com/faithscript)
+- 🔭 I’m currently building [Statloom](https://github.com/faithscript/statloom), a distributed statistical computing platform with pluggable databases, SQL metric definitions, and Python statistical engines.
 
 - 💬 Ask me about **C++, Python, algorithms, backend development, data engineering, and performance optimization**
 
