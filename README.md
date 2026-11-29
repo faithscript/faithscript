@@ -5,8 +5,6 @@
 
 - 🔭 I’m currently building [Statloom](https://github.com/faithscript/statloom), a distributed infrastructure for statistical analysis.
 
-- 💬 Ask me about **C++, Python, algorithms, backend development, data engineering, and performance optimization**
-
 - 📫 How to reach me **fanyanwu6799@gmail.com**
 
 - 📄 Know about my experiences [https://linkedin.com/in/fanyanwu/](https://linkedin.com/in/fanyanwu/)
