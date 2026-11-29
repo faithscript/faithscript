@@ -1,8 +1,3 @@
-<h1 align="center">Hi there, I'm Faith</h1>
-<h3 align="center">I’m a Computer Science and Mathematics student at the University of Maryland who enjoys building things and figuring out how they work.</h3>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=faithscript" alt="faithscript" /></a> </p>
-
 - 🔭 I’m currently building [Statloom](https://github.com/faithscript/statloom), a distributed infrastructure for statistical analysis.
 
 - 📫 How to reach me **fanyanwu6799@gmail.com**
